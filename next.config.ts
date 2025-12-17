@@ -2,13 +2,14 @@ import type { NextConfig } from "next";
 
 const nextConfig = {
   images: {
-    domains: [
-      "dummyimage.com",
-      "i.pinimg.com",
-      "img.freepik.com",
-      "encrypted-tbn0.gstatic.com"
-    ],
-  },
+  remotePatterns: [
+    {
+      protocol: 'https',
+      hostname: 'example.com',
+    },
+  ],
+}
+
 };
 
 export default nextConfig;

@@ -8,7 +8,7 @@ import Testimonialsection from './component/Section/Lastsection'
 
 function page() {
   return (
-    <div>
+    <div className='bg-black-600'>
       <Hero />
           <Cardsection/>
       <Aboutsection/>

@@ -7,13 +7,13 @@ import { motion } from "framer-motion";
 function Footer() {
   return (
     <motion.footer
-      className="text-gray-600 body-font"
+      className="text-red-300 body-font"
       initial={{ opacity: 0, y: 40 }}
       whileInView={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.8, ease: "easeOut" }}
       viewport={{ once: true }}
     >
-      <div className="container px-5 py-8 mx-auto flex items-center sm:flex-row flex-col">
+      <div className="container px-5 py-8 mx-auto flex items-center sm:flex-row flex-col bg-blue-900">
         
         {/* Logo Section */}
         <motion.div
@@ -24,20 +24,20 @@ function Footer() {
         >
           <Link
             href="/"
-            className="flex title-font font-medium items-center md:justify-start justify-center text-gray-900"
+            className="flex title-font font-medium items-center md:justify-start justify-center text-red-300"
           >
             <img
               className="w-14 h-14 p-2 rounded-full"
-              src="/logo.webp"
+              src="/logo-08.png"
               alt="logo"
             />
-            <span className="ml-3 text-xl">Huzaifa Calligraphy</span>
+            <span className="ml-3 text-xl text-red-600">Huzaifa Calligraphy</span>
           </Link>
         </motion.div>
 
         {/* Copyright */}
         <motion.p
-          className="text-sm text-gray-500 sm:ml-4 sm:pl-4 sm:border-l-2 sm:border-gray-200 sm:py-2 sm:mt-0 mt-4"
+          className="text-sm text-red-300 sm:ml-4 sm:pl-4 sm:border-l-2 sm:border-red-950 sm:py-2 sm:mt-0 mt-4"
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           transition={{ delay: 0.4 }}
@@ -46,7 +46,7 @@ function Footer() {
           © 2025 HuzaifaCalligraphy —
           <a
             href="mailto:Huzaifacaligraphy@gmail.com"
-            className="text-gray-600 ml-1"
+            className="text-red-300 ml-1"
           >
             Huzaifacaligraphy@gmail.com
           </a>
@@ -63,7 +63,7 @@ function Footer() {
           {[1, 2, 3, 4].map((_, i) => (
             <motion.a
               key={i}
-              className={`text-gray-500 ${i !== 0 ? "ml-3" : ""}`}
+              className={`text-red-300 ${i !== 0 ? "ml-3" : ""}`}
               whileHover={{ scale: 1.2 }}
               whileTap={{ scale: 0.95 }}
             >

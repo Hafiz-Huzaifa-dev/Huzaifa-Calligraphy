@@ -7,13 +7,13 @@ import { motion } from "framer-motion";
 function Home() {
   return (
     <motion.header
-      className="text-gray-600 body-font flex justify-center items-center w-dvw mt-10"
+      className="text-white body-font flex justify-center items-center w-fullsacreen mt-10 "
       initial={{ y: -60, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.8, ease: "easeOut" }}
     >
       <motion.div
-        className="fixed m-auto w-full bg-white container mx-auto z-20 flex flex-wrap p-5 flex-col md:flex-row items-center"
+        className="fixed m-auto w-full bg-blue-900 container mx-auto z-20 flex flex-wrap p-5 flex-col md:flex-row items-center"
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 0.2 }}
@@ -26,14 +26,14 @@ function Home() {
         >
           <Link
             href="/"
-            className="flex title-font font-medium items-center text-gray-900 mb-4 md:mb-0"
+            className="flex title-font font-medium items-center text-white mb-4 md:mb-0"
           >
             <img
               className="w-14 h-14 p-2 rounded-full"
-              src="/logo.webp"
+              src="/logo-08.png"
               alt="logo"
             />
-            <span className="text-blue-600 ml-3 text-xl">
+            <span className="text-red-600 ml-3 text-xl">
               Huzaifa Calligraphy
             </span>
           </Link>
@@ -54,7 +54,7 @@ function Home() {
             >
               <Link
                 href={item === "Home" ? "/" : `/${item}`}
-                className="mr-5 text-blue-600 hover:text-gray-900"
+                className="mr-5 text-red-400 hover:text-red-600"
               >
                 {item}
               </Link>

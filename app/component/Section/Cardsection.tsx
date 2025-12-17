@@ -5,8 +5,8 @@ import { motion } from "framer-motion";
 
 export function Cardsection() {
   return (
-    <section className="text-gray-600 body-font">
-      <div className="container px-5 py-24 mx-auto">
+    <section className="text-red-300 body-font">
+      <div className="container px-5 py-24 mx-auto bg-blue-500">
 
         {/* Section Animation */}
         <motion.div
@@ -20,17 +20,17 @@ export function Cardsection() {
           {/* CARD DATA */}
           {[
             {
-              img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdpcyX7PRmq4cgx0J5AQ8vOHUEqt788DBRDg&s",
+              img: "/logo-04.png",
               views: "1.6M",
               comments: "220K",
             },
             {
-              img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeZ0fh2xQ0oTZJeV-CBDsH66wYPIUH2gqEoA&s",
+              img: "/logo-03.png",
               views: "2.4M",
               comments: "345K",
             },
             {
-              img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKlMINxSp5OgLxYCQ7ucFbcnVxUDo37ZTIVg&s",
+              img: "/logo-02.png",
               views: "987K",
               comments: "87.5K",
             },
@@ -44,7 +44,7 @@ export function Cardsection() {
               whileHover={{ scale: 1.03 }}
               className="p-4 md:w-1/3"
             >
-              <div className="h-full border-2 border-gray-200 border-opacity-60 rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-300">
+              <div className="h-full border-2 border-blue-950 border-opacity-60 rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-300 bg-blue-950">
                 <img
                   className="lg:h-48 md:h-36 w-full object-cover object-center"
                   src={card.img}
@@ -52,11 +52,11 @@ export function Cardsection() {
                 />
 
                 <div className="p-6">
-                  <h2 className="tracking-widest text-xs title-font font-medium text-gray-400 mb-1">
+                  <h2 className="tracking-widest text-xs title-font font-medium text-red-600 mb-1">
                     CATEGORY
                   </h2>
 
-                  <h1 className="title-font text-lg font-medium text-gray-900 mb-3">
+                  <h1 className="title-font text-lg font-medium text-red-600 mb-3">
                     Arts
                   </h1>
 
@@ -65,7 +65,7 @@ export function Cardsection() {
                   </p>
 
                   <div className="flex items-center flex-wrap">
-                    <a className="text-indigo-500 inline-flex items-center cursor-pointer">
+                    <a className="text-red-300 inline-flex items-center cursor-pointer">
                       Learn More
                       <svg className="w-4 h-4 ml-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                         <path d="M5 12h14"></path>
@@ -73,11 +73,11 @@ export function Cardsection() {
                       </svg>
                     </a>
 
-                    <span className="text-gray-400 mr-3 inline-flex items-center lg:ml-auto ml-auto text-sm pr-3 py-1 border-r-2 border-gray-200">
+                    <span className="text-red-300 mr-3 inline-flex items-center lg:ml-auto ml-auto text-sm pr-3 py-1 border-r-2 border-gray-200">
                       👁 {card.views}
                     </span>
 
-                    <span className="text-gray-400 inline-flex items-center text-sm">
+                    <span className="text-red-300 inline-flex items-center text-sm">
                       💬 {card.comments}
                     </span>
                   </div>
